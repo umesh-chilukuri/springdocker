@@ -9,7 +9,7 @@ public class DockerController {
 
     @GetMapping("/")
     public String home(Model model){
-        model.addAttribute("message","hello from docker");
+        model.addAttribute("message","hello from docker this is my second commit iam not building any jar file all things taken care by the jenkins");
         return "home";
     }
 
